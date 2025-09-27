@@ -91,18 +91,19 @@
 
         .paris2 {
             height: 100vh;
-            width: 100vw;
+            width: 100%;
             display: flex;
-            justify-content: space-evenly;
+            justify-content: space-around;
             align-items: center;
             position: relative;
         }
         .article2{
             backdrop-filter: blur(8px);
+            width: 50%;
         }
         .aside2 {
-            margin-top: 7%;
-            margin-left: 0%;
+           
+            width: 30%;
         }
 
       /* SECTION 3 FOR SINAGPORE */
@@ -496,6 +497,9 @@
             .paris2{
                 width: 135%;
                 height: 105vh;
+            }
+            .article2{
+                width: 40%;
             }
             .singapore3{
                 width: 135%;
