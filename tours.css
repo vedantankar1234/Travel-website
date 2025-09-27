@@ -1,0 +1,525 @@
+       *{ 
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            color: white;
+            
+            
+            
+        }
+
+        .head{
+            width: 100vw;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: navy;
+            /* position: fixed; */
+            top: 0;
+            z-index: 1;
+            
+        }
+
+            body {
+                overflow-x: hidden;
+                height: 100vh;
+                width: 100vw;
+            } 
+
+        #logo {
+            height: 80px;
+            width: 105px;
+            margin-right: 25%;
+        }
+
+        marquee{
+            color: #000;
+        }
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 65px;
+            padding: 20px;
+            font-family: cursive;
+            color: black;
+            /* background: rgba(0,0,0,0.4);  */
+            /* backdrop-filter: blur(8px); */
+            color: white;
+            list-style: none;
+        }
+        #btn{
+            border: none;
+            background-color: blueviolet;
+            color: white;
+            height: 30px;
+            width: 135px;
+        }
+        #btn:hover{
+            background-color: wheat;
+            /* transform: scale(1.1); */
+            transition: 0.5s;
+            cursor: pointer;
+            color: black;
+        }
+
+        /* SECTION 1 FOR MAIN TOURS & TRAVELS */
+
+        .main{
+            
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background: linear-gradient(to red, #6dd5ed, #2193b0);
+            height: 100vh;
+            width: 100vw;
+        }
+        .aside1{
+            width: 30%;
+            
+        }
+         .article1{   
+            
+            color: white;
+            font-size: larger;
+            backdrop-filter: blur(10px);
+            width: 50%;
+        }
+
+            /* SECTION 2 FOR PARIS */
+
+        .paris2 {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            position: relative;
+        }
+        .article2{
+            backdrop-filter: blur(8px);
+        }
+        .aside2 {
+            margin-top: 7%;
+            margin-left: 0%;
+        }
+
+      /* SECTION 3 FOR SINAGPORE */
+
+         .singapore3 {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+        }
+        .article3 {
+            width: 30%
+        }
+        .aside3 {
+           width: 50%;
+             color: black;
+            font-size: larger;
+            backdrop-filter: blur(8px);
+        }
+
+        /* SECTION 4 FOR DUBAI */
+
+       .DUBAI4 {
+            display: flex;
+            justify-content: space-around;     
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+        .article4 {
+        
+            color: red;
+            font-size: larger;
+           width: 50%;
+        }
+        .aside4 {
+            width: 30%;
+        }
+
+        /* SECTION 5 FOR SHANGHAI */
+
+        .SHANGHAI5 {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+
+        .article5 {
+            width: 30%;
+            
+        }
+        .aside5 {
+           width: 50%;
+            color: white;
+            font-size: larger;
+        }
+
+        /* SECTION 6 FOR BANGKOK */
+
+        .BANGKOK6 {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+            color: white;
+        }
+
+        .article6 {
+          width: 50%;
+            color: white;
+            font-size: larger;
+        }
+        .aside6 {
+            width: 30%;
+        }
+
+        /*   EXTRAS        */
+
+        img {
+            height: 350px;
+            width: 465px;
+            border-radius: 50px;
+        }
+
+
+        div {
+            display: flex;
+            /* justify-content: center; */
+            align-items: center;
+            gap: 115px;
+
+        }
+
+        .button{
+            height: 30px;
+            width: 165px;
+            border: none;
+            margin-top: 5%;
+            border: none;
+            color: white;
+            background-color: purple;
+        }
+        .button:hover{
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            transform: scale(1.01);
+            box-shadow: 0px 0px 5px 5px grey;
+            
+        }
+
+      
+
+
+     /* BACKGROUND IMAGES AND PROPERTIES STARTS HERE */
+
+          .bgmain {
+            position: absolute;
+            height: 100vh;
+            width: 100vw;
+            background-image: url(./Assets1/bg\ travels.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            filter: blur(1px);
+            z-index: -1;
+        }
+
+        .bg-paris {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 105vh;
+            width: 100%;
+            background-image: url(./Assets1/bg\ paris.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: blur(2px);
+            z-index: -1;
+        }
+
+        .bg-singapore {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            width: 100%;
+            background-image: url(./Assets1/bg\ singapore.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: blur(3px);
+            z-index: -1;
+        }
+
+        .bg-dubai {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-image: url(./Assets1/bg\ dubai.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: blur(3px);
+            z-index: -1;
+        }
+
+        .bg-shanghai {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-image: url(./Assets1/bg\ shanghai.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: blur(1px);
+            z-index: -1;
+        }
+
+        .bg-bangkok {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-image: url(./Assets1/bg\ bangkok.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            filter: blur(1px);
+            z-index: -1;
+        }
+
+      
+         /* BACKGROUND PROPERTIES ENDS HERE */
+       
+     
+
+        /* nav p:nth-child(2){
+            color: black;
+        } */
+        .color {
+            color: white;
+        }
+
+        .color:hover {
+            cursor: pointer;
+            color: gold;
+            transform: scale(1.2);
+        }
+
+        
+   /* FOOTER SECTIONS STARTS HERE */
+      
+
+        footer {
+            background: linear-gradient(to top, #000000, #434343);
+            color: white;
+            padding: 40px 20px 20px 20px;
+            font-family: Arial, sans-serif;
+            width: 100vw;
+        
+        }
+
+        .footer-container {
+            display: flex;
+            /* flex-wrap: wrap; */
+            justify-content: space-around;
+            align-items: flex-start;
+        }
+
+        .footer-column {
+            margin: 20px;
+            min-width: 200px;
+        }
+
+        .footer-column h2,
+        .footer-column h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        .footer-column p,
+        .footer-column ul li {
+            font-size: 14px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-column ul li a:hover {
+            color: gold;
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid #777;
+            padding-top: 20px;
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        .services {
+            background-image: url('./Assets1/bg\ footer.jpeg'); 
+            background-size: cover;
+            background-position: center;
+            color: white;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .hero {
+            height: 500px;
+            /* background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #00f2fe;
+            border: none;
+            color: #000;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .hero button:hover {
+            transform: scale(1.05);
+
+        }
+   
+       
+
+        
+         @media screen and (max-width:480px){
+          
+            .head{
+            width: 360%;
+           }
+           marquee{
+            width: 360%;
+           }
+           .bgmain{
+            width: 420vw;
+           }
+            .main{
+                width: 300%;
+            
+            }
+            /* .bg-paris{
+                width: 420vw;
+            } */
+            .paris2{
+                width: 360%;
+                height: 105vh;
+            }
+            .singapore3{
+                width: 360%;
+            }
+            .DUBAI4{
+                width: 360%;
+            }
+            .SHANGHAI5{
+                width: 360%;
+            }
+            .BANGKOK6{
+                width: 360%;
+            }
+            .services{
+                width: 360%;
+            }
+            footer{
+                width: 360%;
+            }
+            img{
+                width: 375px;
+            }
+            .footer-container{
+                justify-content: space-evenly;
+                gap: 15px;
+            }
+        }
+
+        @media screen and (min-width:480px) and (max-width:780px){
+            .head{
+                width: 135%;
+            }
+            marquee{
+                width: 135%;
+            }
+            .bgmain{
+                width: 170%;
+            }
+            .paris2{
+                width: 135%;
+                height: 105vh;
+            }
+            .singapore3{
+                width: 135%;
+            }
+            .DUBAI4{
+                width: 135%;
+            }
+            img{
+                width: 358px;
+            }
+            .SHANGHAI5{
+                width: 135%;
+            }
+            .BANGKOK6{
+                width: 135%;
+            }
+            .services{
+                width: 135%;
+            }
+            footer{
+                width: 135%;
+            }
+            .footer-container{
+                gap: 15px;
+            }
+        }
+            
